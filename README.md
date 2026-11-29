@@ -115,5 +115,5 @@ A production admin dashboard would use authenticated backend APIs and a database
 ## Author
 
 **Your Name**
-- GitHub: [your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+- GitHub: [your-username](https://github.com/KhushnurAnjum26))
+- LinkedIn: [your-profile](https://linkedin.com/in/khushnur-anjum-tashme)
