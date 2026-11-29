@@ -4,10 +4,6 @@
 
 A responsive admin dashboard built with React, where an administrator can monitor business statistics, manage users and products, track orders and analyze sales performance.
 
-> ⚠️ **Frontend demo:** This project uses mock data and the browser's localStorage. It is not a production admin system: there is no backend, database or authentication. See [Why localStorage?](#why-localstorage) below.
-
-🚧 **Status:** In progress
-
 ## Features
 
 ### Dashboard overview
