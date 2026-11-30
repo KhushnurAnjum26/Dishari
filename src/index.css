@@ -1,1 +1,81 @@
-@import "tailwindcss";
+@import "tailwindcss";@import "tailwindcss";
+
+/* Dark mode: every dark: class turns on when <html> has the class "dark" */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Colors for the charts. The .dark block swaps them in dark mode. */
+:root {
+  --chart-accent: #059669;
+  --chart-grid: #e2e8f0;
+  --chart-text: #64748b;
+  --chart-surface: #ffffff;
+}
+
+.dark {
+  --chart-accent: #10b981;
+  --chart-grid: #334155;
+  --chart-text: #94a3b8;
+  --chart-surface: #1e293b;
+  color-scheme: dark;
+}
+
+/* Our own reusable classes, built from Tailwind classes with @apply */
+@layer components {
+  /* White box with a border, used for every panel */
+  .card {
+    @apply rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-700 dark:bg-slate-800;
+  }
+
+  /* Grey secondary text */
+  .muted {
+    @apply text-slate-500 dark:text-slate-400;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-emerald-700;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-red-700;
+  }
+
+  /* Small square button that holds only an icon */
+  .icon-btn {
+    @apply rounded-lg p-2 text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-slate-100;
+  }
+
+  /* Form fields */
+  .input {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 focus:outline-none dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100;
+  }
+
+  .label {
+    @apply mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300;
+  }
+
+  /* Tables: put className="data-table" on a <table> */
+  .data-table {
+    @apply w-full text-left text-sm;
+  }
+
+  .data-table th {
+    @apply border-b border-slate-200 px-4 py-3 text-xs font-medium tracking-wide whitespace-nowrap text-slate-500 uppercase dark:border-slate-700 dark:text-slate-400;
+  }
+
+  .data-table td {
+    @apply border-b border-slate-100 px-4 py-3 whitespace-nowrap dark:border-slate-700/60;
+  }
+
+  .data-table tbody tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .data-table tbody tr {
+    @apply transition-colors hover:bg-slate-50 dark:hover:bg-slate-700/30;
+  }
+}
