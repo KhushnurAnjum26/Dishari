@@ -97,7 +97,7 @@ src/
 ### Light and dark mode
 <p>
   <img src="screenshots/Dashboard-light-theme.png" alt="Light mode" width="49%">
-  <img src="screenshots/Dashboard-dark-theme.png" alt="Dark mode" width="49%">
+  <img src="D:\Projects\Dishari-dashboard\Dishari\screenshots\Dashboard-Mobile-Menu.png" alt="Dark mode" width="49%">
 </p>
 
 ### User management
