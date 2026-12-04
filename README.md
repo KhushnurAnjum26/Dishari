@@ -1,5 +1,7 @@
 # Dishari Dashboard
 
+![Dishari dashboard overview](screenshots/Dashboard-light-theme.png)
+
 > **Dishari** (দিশারী) means "the one who shows the way." This dashboard guides an admin's decisions by bringing revenue, users, products and orders together in one place.
 
 A responsive admin dashboard built with React, where an administrator can monitor business statistics, manage users and products, track orders and analyze sales performance.
@@ -94,15 +96,15 @@ src/
 
 ### Light and dark mode
 <p>
-  <img src="screenshots/dashboard-light.png" alt="Light mode" width="49%">
-  <img src="screenshots/dashboard-dark.png" alt="Dark mode" width="49%">
+  <img src="screenshots/Dashboard-light-theme.png" alt="Light mode" width="49%">
+  <img src="screenshots/Dashboard-dark-theme.png" alt="Dark mode" width="49%">
 </p>
 
 ### User management
-![Users page with search and filters](screenshots/users.png)
+![Users page with search and filters](screenshots/Add-User-PopUp.png)
 
 ### Mobile
-<img src="screenshots/mobile.png" alt="Dashboard on a phone" width="300">
+<img src="screenshots/Dashboard-mobile-menu.png" alt="Dashboard on a phone" width="300">
 
 ## Why localStorage?
 
