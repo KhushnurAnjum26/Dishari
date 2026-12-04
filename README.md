@@ -153,7 +153,7 @@ A production admin dashboard would use authenticated backend APIs and a database
 - [x] Layout, sidebar, navbar and dashboard overview with charts
 - [x] User, product and order management
 - [x] localStorage persistence, settings and dark mode
-- [ ] Deploy a live demo
+- [x] Deploy a live demo
 - [ ] Connect to a real backend API with login
 
 ## Author
