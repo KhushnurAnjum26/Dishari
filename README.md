@@ -6,7 +6,6 @@
 
 A responsive admin dashboard built with React, where an administrator can monitor business statistics, manage users and products, track orders and analyze sales performance.
 
-> ⚠️ **Frontend demo:** This project uses mock data and the browser's localStorage. It is not a production admin system: there is no backend, database or authentication. See [Why localStorage?](#why-localstorage) below.
 
 ## Features
 
@@ -22,6 +21,7 @@ A responsive admin dashboard built with React, where an administrator can monito
 - Search by name or email
 - Filter by role and status
 - Add, edit and delete users, with a confirmation before deleting
+
 
 ### Product management
 - Product table with prices in Taka (৳)
@@ -55,6 +55,10 @@ A responsive admin dashboard built with React, where an administrator can monito
 
 ### User management
 ![Add user pop-up](screenshots/add-user.png)
+
+
+### Product management
+![Products page with stock indicators](screenshots/Product-View.png)
 
 ### Mobile
 <img src="screenshots/mobile-menu.png" alt="Mobile menu" width="300">
