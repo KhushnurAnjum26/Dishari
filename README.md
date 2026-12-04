@@ -1,4 +1,4 @@
-# Dishari Dashboard
+# Dishari 
 
 ![Dishari dashboard overview](screenshots/dashboard-light.png)
 
