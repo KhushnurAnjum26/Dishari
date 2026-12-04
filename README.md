@@ -6,6 +6,9 @@
 
 A responsive admin dashboard built with React, where an administrator can monitor business statistics, manage users and products, track orders and analyze sales performance.
 
+Website: dishari-tawny.vercel.app
+Repository: https://github.com/KhushnurAnjum26/Dishari
+
 
 ## Features
 
