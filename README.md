@@ -87,9 +87,22 @@ src/
 └── index.css
 ```
 
-## Screenshots
+## Project Demo
 
-_Coming soon._
+### Dashboard
+![Dashboard in light mode](screenshots/dashboard-light.png)
+
+### Light and dark mode
+<p>
+  <img src="screenshots/dashboard-light.png" alt="Light mode" width="49%">
+  <img src="screenshots/dashboard-dark.png" alt="Dark mode" width="49%">
+</p>
+
+### User management
+![Users page with search and filters](screenshots/users.png)
+
+### Mobile
+<img src="screenshots/mobile.png" alt="Dashboard on a phone" width="300">
 
 ## Why localStorage?
 
